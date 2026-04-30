@@ -11,9 +11,12 @@ import {
   ShieldCheck,
   Wrench,
 } from 'lucide-react';
-import heroPoster from './assets/hero.png';
-import scrollAnimationMp4 from './assets/scroll_animation_v2.mp4';
-import scrollAnimationMobileMp4 from './assets/scroll_animation_mobile.mp4';
+
+const resolvePublicAsset = (assetPath) => `${import.meta.env.BASE_URL}${assetPath}`;
+
+const heroPoster = resolvePublicAsset('media/hero.png');
+const scrollAnimationMp4 = resolvePublicAsset('media/scroll_animation_v2.mp4');
+const scrollAnimationMobileMp4 = resolvePublicAsset('media/scroll_animation_mobile.mp4');
 
 const navLinks = [
   { href: '#services', label: 'Services' },
